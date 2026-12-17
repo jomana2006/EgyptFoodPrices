@@ -13,9 +13,17 @@ You can find the data at `data/raw/`, or in the website itself at https://data.h
 ## Repository Architecture
 
 |--`EgyptFoodPrices`
+
+
      |--`.github/workflows/`
+
+
           |--`ci.yml`
+
+
      |--`data/`
+
+     
           |--`processed/`
           |--`raw/`
                |--`wfp_food_prices_egy.csv`
