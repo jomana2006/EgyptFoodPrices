@@ -13,9 +13,11 @@ You can find the data at `data/raw/`, or in the website itself at https://data.h
 ## Repository Architecture
 
 ```text
+
 EgyptFoodPrices
-├── .github/workflows/
-│   └── ci.yml
+├── .github/
+│   ├── workflows/
+│   │   └── ci.yml
 ├── data/
 │   ├── processed/
 │   ├── raw/
@@ -42,4 +44,5 @@ EgyptFoodPrices
 ├── params.yaml
 ├── README.md
 └── requirements.txt
+
 ```
