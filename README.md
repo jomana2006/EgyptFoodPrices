@@ -13,36 +13,34 @@ You can find the data at `data/raw/`, or in the website itself at https://data.h
 ## Repository Architecture
 
 ```text
-
-EgyptFoodPrices
+EgyptFoodPrices/
 ├── .github/
-│   ├── workflows/
-│   │   └── ci.yml
+│   └── workflows/
+│       └── ci.yml               # CI/CD pipeline configuration
 ├── data/
-│   ├── processed/
-│   ├── raw/
-│   │   └── wfp_food_prices_egy.csv
-├── models/
+│   ├── processed/               # Cleaned and transformed datasets
+│   └── raw/
+│       └── wfp_food_prices_egy.csv
+├── models/                      # Trained model artifacts
 ├── notebooks/
-│   ├── Exploration.ipynb
+│   └── Exploration.ipynb        # Exploratory data analysis
 ├── src/
 │   ├── api/
-│   │   └── main.py
+│   │   └── main.py              # API endpoints for inference
 │   ├── __init__.py
-│   ├── evaluate.py
-│   ├── ingest.py
-│   ├── prepare.py
-│   ├── train.py
+│   ├── evaluate.py              # Model evaluation scripts
+│   ├── ingest.py                # Data ingestion pipeline
+│   ├── prepare.py               # Feature engineering & preprocessing
+│   └── train.py                 # Model training script
 ├── tests/
-│   │   └── test_prepare.py
+│   └── test_prepare.py          # Unit tests for data preparation
 ├── .dockerignore
-├── .env.example
+├── .env.example                 # Environment variable template
 ├── .gitignore
-├── Dockerfile
-├── dvc.yaml
+├── Dockerfile                   # Container build instructions
+├── dvc.yaml                     # Data Version Control pipeline stages
 ├── LICENSE
-├── params.yaml
+├── params.yaml                  # Hyperparameters and pipeline settings
 ├── README.md
-└── requirements.txt
-
+└── requirements.txt             # Python dependencies
 ```
