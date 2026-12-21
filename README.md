@@ -49,24 +49,35 @@ EgyptFoodPrices/
 
 ## Repository Setup
 
-To set up this project and run everything you need:
+To set up this project and run everything you need: *coming soon*
 
 ## How to Run this Repository
 
-asjfj
+*coming soon*
 
 ## Approach and Methods
 
-sfjgfs
+After a lot of exploring in `notebooks/Exploration.ipynb`, there are features that add no value to the data and would be useless if we kept them in training. The features are listed below with the reasons:
+
+| Feature | Reason |
+| --- | --- |
+| `Admin1` | Has 70.11% of it's instance `NaN`. The first thing I noticed, then, after checking in the count plot that there was only one unique value in the filled instances, I figured it wouldn't add much value to the training. |
+| `Admin2` | Same reason as `Admin1`. 70.11% of the instances were `NaN`, and has only one unique value in its filled instances. |
+| `Latitude` | 70.11% of instances are `NaN`, and the values present do not add value to the data. |
+| `Longitude` | Same reason as `Latitude`. 70.11% of the instances were `NaN`, and the values present do not add value to the data. |
+| `Market` | The two values are `National Average` and `Cairo (National Average)`, which after exploring ended up being the same market, just named differently. This won't affect training in a way where the model is learning two different market prices, so it will be dropped. |
+| `MarketID` | Same reason as `Market`. `MarketID` ties to the `Market`. |
+| `PriceType` | Only a single value, doesn't add anything to training. |
+| `Currency` | Based in Egypt, price is in EGP. Won't affect training. |
 
 ## Limitations of the Project
 
-djgdg
+*coming soon*
 
 ## Results
 
-fgdjd
+*coming soon*
 
 ## Credits and Acknowledgements
 
-afjjd
+*coming soon*
