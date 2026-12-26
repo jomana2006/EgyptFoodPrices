@@ -65,10 +65,12 @@ After a lot of exploring in `notebooks/Exploration.ipynb`, there are features th
 | `Admin2` | Same reason as `Admin1`. 70.11% of the instances were `NaN`, and has only one unique value in its filled instances. |
 | `Latitude` | 70.11% of instances are `NaN`, and the values present do not add value to the data. |
 | `Longitude` | Same reason as `Latitude`. 70.11% of the instances were `NaN`, and the values present do not add value to the data. |
-| `Market` | The two values are `National Average` and `Cairo (National Average)`, which after exploring ended up being the same market, just named differently. This won't affect training in a way where the model is learning two different market prices, so it will be dropped. |
-| `MarketID` | Same reason as `Market`. `MarketID` ties to the `Market`. |
+| `MarketID` | Label for the `Market` feature. |
+| `CommodityID` | Label for the `Commodity` feature. |
 | `PriceType` | Only a single value, doesn't add anything to training. |
+| `PriceFlag` | Only a single value, doesn't add anything to training. |
 | `Currency` | Based in Egypt, price is in EGP. Won't affect training. |
+| `USDPrice` | Leaks to the target. |
 
 ## Limitations of the Project
 
